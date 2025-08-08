@@ -1,0 +1,135 @@
+:root{
+  --main-color:#0090f0;
+  --p-color:#7b7b7b;
+  --bg-color:#f3f3f3;
+  --color-heading:#253237;
+  --border-color:#d6d6d6d5;;
+}
+.top_slide{
+  position:relative;
+  margin-bottom:20px;
+  border-bottom:1px solid var(--border-color);
+  padding:15px 20px 20px 0;
+}
+.top_slide::after{
+  content:"";
+  position:absolute;
+  bottom:-1px;
+  width:100px;
+  height:2px;
+  background:var(--main-color);
+}
+.top_slide h2{
+  font-size:30px;
+  color:var(--main-color);
+  margin-bottom:10px;
+  text-transform:capitalize;
+}
+.slide_products{
+  padding:50px 0;
+}
+.product{
+  width:250px;
+  background:#fff;
+  padding:25px 15px;
+  border:1px solid var(--border-color);;
+  transition:0.3s;
+  border-radius:14px;
+  position:relative;
+  overflow:hidden;  
+}
+
+.product:hover{
+  border-color:var(--main-color); 
+  box-shadow:10px 10px 15px #949494;
+}
+.product:hover .icon{
+  right:20px;
+}
+.product .img_product{
+  position:relative;
+  height:180px;
+  padding:0 20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:27px;
+}
+.product .img_product img{
+  height:160px;
+  width:auto;
+}
+.product .name_product{
+  margin-bottom:10px;
+  color:var(--color-heading);
+  overflow:hidden;
+  text-overflow:ellipsis;
+  display:-webkit-box;
+  -webkit-line-clamp:1;
+  -webkit-box-orient:vertical;
+}
+.product.in-cart .icon .btn_c{
+  background:var(--main-color);
+  pointer-events:none;
+}
+.product.in-cart .icon .btn_c svg{
+  fill:#fff;
+  cursor-event:none;
+}
+.product .star{
+  margin:15px 0;
+  display:flex;
+  gap:5px;
+}
+.product .star svg{
+  fill:#f8d941;
+  font-size:18px
+}
+.product .price{
+  color:var(--main-color);
+  font-size:18px;
+  font-weight:bold;
+  margin-bottom:15px;
+}
+.product .icon{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  display:flex;
+  flex-direction:column;
+  right:-50px;
+  gap:10px;
+  
+}
+.product .icon span{
+  width:40px;
+  height:40px;
+  background:var(--bg-color);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius:50%;
+  cursor:pointer;
+  transition:0.5s;  
+}
+.product .icon span.in-favorites {
+  background: var(--main-color);
+}
+
+.product .icon span.in-favorites svg {
+  fill: #ef2525;
+}
+
+.product .status{
+  position:absolute;
+  top:-10px;
+  left:50%;
+  transform:translateX(-50%);
+  color:var(--main-color);  
+  font-size:30px;
+  transition:0.4s;    
+}
+.product.in-cart .status{
+  color:#fff;
+  top:15px;
+}
